@@ -628,6 +628,7 @@ class ConsoleUI:
 
     def cvc(self):
         self.clear_screen()
+        print(f" 1: Padawan\n 2: Knight\n 3: Master\n 4: Sith\n 5: Emperor")
         l1 = int(input("AI 1 Level: "))
         l2 = int(input("AI 2 Level: "))
         fb = input("Show Thinking (y/n)? ") == "y"
